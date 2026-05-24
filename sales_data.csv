@@ -1,0 +1,25 @@
+Order Date,Ship Date,Category,Sub-Category,Sales,Profit,Region,State,Quantity
+2023-01-05,2023-01-08,Technology,Phones,500,120,West,CA,2
+2023-01-12,2023-01-15,Furniture,Chairs,300,50,East,NY,1
+2023-01-20,2023-01-22,Office Supplies,Binders,150,30,Central,TX,3
+2023-02-03,2023-02-05,Technology,Laptops,1200,300,West,CA,1
+2023-02-10,2023-02-12,Furniture,Tables,450,80,East,NY,1
+2023-02-18,2023-02-20,Office Supplies,Paper,90,20,Central,TX,5
+2023-03-01,2023-03-03,Technology,Accessories,200,60,West,CA,4
+2023-03-07,2023-03-09,Furniture,Chairs,350,70,East,NY,2
+2023-03-15,2023-03-18,Office Supplies,Storage,180,40,Central,TX,2
+2023-04-02,2023-04-04,Technology,Phones,650,150,West,CA,3
+2023-04-10,2023-04-12,Furniture,Tables,500,90,East,NY,2
+2023-04-18,2023-04-20,Office Supplies,Binders,130,25,Central,TX,3
+2024-01-05,2024-01-07,Technology,Laptops,1400,350,West,CA,1
+2024-01-12,2024-01-15,Furniture,Chairs,320,60,East,NY,2
+2024-01-20,2024-01-22,Office Supplies,Paper,100,25,Central,TX,6
+2024-02-03,2024-02-05,Technology,Phones,700,160,West,CA,2
+2024-02-10,2024-02-12,Furniture,Tables,480,85,East,NY,1
+2024-02-18,2024-02-20,Office Supplies,Storage,200,50,Central,TX,2
+2024-03-01,2024-03-03,Technology,Accessories,250,70,West,CA,5
+2024-03-07,2024-03-09,Furniture,Chairs,360,75,East,NY,2
+2024-03-15,2024-03-18,Office Supplies,Binders,140,30,Central,TX,4
+2024-04-02,2024-04-04,Technology,Laptops,1500,400,West,CA,1
+2024-04-10,2024-04-12,Furniture,Tables,520,95,East,NY,2
+2024-04-18,2024-04-20,Office Supplies,Paper,110,30,Central,TX,5
